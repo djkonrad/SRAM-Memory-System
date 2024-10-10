@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      sgriffith36
+HostName                       ece-linlab01.ece.gatech.edu
+ProcessIdentifier              10701
+ProcessCreationTime_UTC        1728583341
+ProcessCreationTime_Readable   Thu Oct 10 14:02:21 2024 EDT
+AppIdentifier                  /tools/software/cadence/ic/latest/tools/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/nand/maestro/maestro.sdb
+TimeEditLocked                 Thu Oct 10 14:34:16 2024 EDT
