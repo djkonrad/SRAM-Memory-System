@@ -3,6 +3,8 @@
     <namedstimuli>
         <stimuliname>Vdd</stimuliname>
         <timeStamp>10/10/2024;2:54:48:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
         <srctype>dc</srctype>
         <sourcetype>V</sourcetype>
@@ -27,6 +29,8 @@
     <namedstimuli>
         <stimuliname>Vin_A</stimuliname>
         <timeStamp>10/10/2024;2:55:4:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
         <srctype>pulse</srctype>
         <sourcetype>V</sourcetype>
@@ -71,7 +75,9 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>Vin_B</stimuliname>
-        <timeStamp>10/10/2024;2:55:12:PM</timeStamp>
+        <timeStamp>17/10/2024;3:15:15:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
         <srctype>pulse</srctype>
         <sourcetype>V</sourcetype>
@@ -110,6 +116,13 @@
                 <prompt>Period</prompt>
                 <datatype>string</datatype>
                 <value>4n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>td</cdfname>
+                <prompt>Delay time</prompt>
+                <datatype>string</datatype>
+                <value>200ps</value>
                 <defvalue></defvalue>
             </parameter>
         </parameterset>

@@ -28,7 +28,7 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>Vin_D</stimuliname>
-        <timeStamp>10/10/2024;4:20:51:PM</timeStamp>
+        <timeStamp>17/10/2024;2:31:10:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -68,14 +68,14 @@
                 <cdfname>per</cdfname>
                 <prompt>Period</prompt>
                 <datatype>string</datatype>
-                <value>2n</value>
+                <value>4n</value>
                 <defvalue></defvalue>
             </parameter>
             <parameter>
                 <cdfname>td</cdfname>
                 <prompt>Delay time</prompt>
                 <datatype>string</datatype>
-                <value>999ps</value>
+                <value>900ps</value>
                 <defvalue></defvalue>
             </parameter>
         </parameterset>

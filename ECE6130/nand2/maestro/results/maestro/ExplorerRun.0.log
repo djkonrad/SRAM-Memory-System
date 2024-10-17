@@ -1,6 +1,6 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Thu Oct 10 15:13:25 2024 
+Current time: Thu Oct 17 15:24:44 2024 
 Best design point: 1
 Design specs: 
 	ECE6130_nand2_1	corner	Nominal - 
@@ -10,4 +10,4 @@ ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Thu Oct 10 15:13:35 2024 
+Current time: Thu Oct 17 15:24:51 2024 
