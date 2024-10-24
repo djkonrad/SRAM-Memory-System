@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>Oct 24 16:04:41 2024</timestamp>
+			<uuid>{fad60559-fcf5-4c57-8e15-c45d6cc0f4e6}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/mux_all_tg/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/mux_all_tg/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/nethome/sgriffith36/simulation/ECE6130/mux_all_tg/maestro/results/maestro/ExplorerRun.0</psfdir>
+			<simdir>/nethome/sgriffith36/simulation/ECE6130/mux_all_tg/maestro/results/maestro/ExplorerRun.0</simdir>
+		</historyentry>
+	</history>
+</setupdb>
