@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>Oct 24 18:29:42 2024</timestamp>
+			<uuid>{474d7f6d-83a9-4091-a88e-1362b463c66d}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130_Lionel_Andy/ColumnDecoder2to4_Test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130_Lionel_Andy/ColumnDecoder2to4_Test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/nethome/ltesi3/simulation/ECE6130_Lionel_Andy/ColumnDecoder2to4_Test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ECE6130_Lionel_Andy/ColumnDecoder2to4_Test/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+	</history>
+</setupdb>

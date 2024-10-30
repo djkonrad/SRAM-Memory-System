@@ -28,7 +28,7 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>Vin_D</stimuliname>
-        <timeStamp>17/10/2024;4:57:54:PM</timeStamp>
+        <timeStamp>30/10/2024;1:9:28:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -75,7 +75,7 @@
                 <cdfname>td</cdfname>
                 <prompt>Delay time</prompt>
                 <datatype>string</datatype>
-                <value>900ps</value>
+                <value>800ps</value>
                 <defvalue></defvalue>
             </parameter>
         </parameterset>

@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      sgriffith36
+HostName                       ece-linlab04.ece.gatech.edu
+ProcessIdentifier              473405
+ProcessCreationTime_UTC        1730305586
+ProcessCreationTime_Readable   Wed Oct 30 12:26:26 2024 EDT
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/address_circuit/schematic/sch.oa.cdslck
+TimeEditLocked                 Wed Oct 30 14:50:50 2024 EDT
