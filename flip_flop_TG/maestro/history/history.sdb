@@ -3,8 +3,8 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Oct 30 13:59:42 2024</timestamp>
-			<uuid>{d0dbc3fb-b3ad-4402-95a1-2cda1d9e8c02}</uuid>
+			<timestamp>Oct 30 19:43:32 2024</timestamp>
+			<uuid>{1b156e53-bb7f-401a-88f8-e40693883ab5}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
 			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/flip_flop_TG/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>

@@ -32,9 +32,20 @@
 				</tooloptions>
 				<vars>
 					<var>VDD
-						<value>0.6</value>
+						<value>0.8</value>
+					</var>
+					<var>Td
+						<value>350ps</value>
 					</var>
 				</vars>
+				<outputs>
+					<output>"/CLK"
+						<evalType>point</evalType>
+					</output>
+					<output>/CLK
+						<evalType>point</evalType>
+					</output>
+				</outputs>
 			</test>
 		</tests>
 		<extensions>
