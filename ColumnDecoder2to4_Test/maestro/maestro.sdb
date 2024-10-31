@@ -15,7 +15,7 @@
 						<value>ColumnDecoder2to4_Test</value>
 					</option>
 					<option>lib
-						<value>ECE6130_Lionel_Andy</value>
+						<value>ece6130_project</value>
 					</option>
 					<option>path
 						<value>$AXL_SETUPDB_DIR</value>
