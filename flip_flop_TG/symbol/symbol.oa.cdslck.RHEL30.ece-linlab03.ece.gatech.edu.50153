@@ -13,4 +13,4 @@ AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
 FilePathUsedToEditLock         /nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/flip_flop_TG/symbol/symbol.oa.cdslck
-TimeEditLocked                 Thu Oct 31 16:19:59 2024 EDT
+TimeEditLocked                 Thu Oct 31 16:54:47 2024 EDT
