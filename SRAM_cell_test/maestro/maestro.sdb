@@ -8,14 +8,14 @@
 		<sharedvarinfo></sharedvarinfo>
 		<overwritehistory>0</overwritehistory>
 		<tests>
-			<test>ECE6130_SRAM_cell1_1
+			<test>ece6130_project_SRAM_cell1_1
 				<tool>ADE</tool>
 				<tooloptions>
 					<option>cell
-						<value>SRAM_cell1</value>
+						<value>SRAM_cell_test</value>
 					</option>
 					<option>lib
-						<value>ECE6130</value>
+						<value>ece6130_project</value>
 					</option>
 					<option>path
 						<value>$AXL_SETUPDB_DIR</value>
@@ -30,8 +30,18 @@
 						<value>active</value>
 					</option>
 				</tooloptions>
+				<vars>
+					<var>V
+						<value></value>
+					</var>
+				</vars>
+				<origoptions></origoptions>
 			</test>
 		</tests>
+		<currentmode>Single Run, Sweeps and Corners</currentmode>
+		<checksasserts netlist="0">
+			<test netlist="0" netlistscope="all">ece6130_project_SRAM_cell1_1</test>
+		</checksasserts>
 		<extensions>
 			<extension>Parasitics
 				<callback>_parSetupDBExtensionCB</callback>
@@ -39,10 +49,6 @@
 				<icontype></icontype>
 			</extension>
 		</extensions>
-		<currentmode>Single Run, Sweeps and Corners</currentmode>
-		<checksasserts netlist="0">
-			<test netlist="0" netlistscope="all">ECE6130_SRAM_cell1_1</test>
-		</checksasserts>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
 				<value>(None)</value>
