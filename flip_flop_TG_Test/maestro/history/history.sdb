@@ -3,16 +3,16 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Oct 30 22:49:25 2024</timestamp>
-			<uuid>{9d222d5b-7cc2-4b69-aa64-2f9f16eba946}</uuid>
+			<timestamp>Nov 7 11:23:50 2024</timestamp>
+			<uuid>{4bcd2370-32eb-41a1-829e-24cacb062fca}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
 			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
-			<runlog>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ECE6130/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlog>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
-			<psfdir>/nethome/sgriffith36/simulation/ECE6130/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
-			<simdir>$AXL_PROJECT_DIR/ECE6130/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<psfdir>/nethome/sgriffith36/simulation/ece6130_project/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ece6130_project/flip_flop_TG_Test/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
 	</history>
 </setupdb>

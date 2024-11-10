@@ -3,16 +3,16 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Oct 10 15:04:42 2024</timestamp>
-			<uuid>{ac45d237-409c-45a7-856d-620d77a2baab}</uuid>
+			<timestamp>Nov 7 14:20:46 2024</timestamp>
+			<uuid>{a9a713d6-7a22-4bcc-9853-627553df9e21}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname></resultsname>
-			<simresults></simresults>
-			<runlog></runlog>
-			<runlogfile></runlogfile>
-			<psfdir></psfdir>
-			<simdir></simdir>
+			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Inverter_Reg_1/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Inverter_Reg_1/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/nethome/sgriffith36/simulation/ece6130_project/Inverter_Reg_1/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ece6130_project/Inverter_Reg_1/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
 	</history>
 </setupdb>

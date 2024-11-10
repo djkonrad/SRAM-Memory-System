@@ -1,6 +1,6 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Wed Oct 30 22:49:26 2024 
+Current time: Thu Nov  7 11:23:51 2024 
 Best design point: 1
 Design specs: 
 	ECE6130_flip_flop_TG_Test_1	corner	Nominal - 
@@ -10,4 +10,4 @@ ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Wed Oct 30 22:49:38 2024 
+Current time: Thu Nov  7 11:24:02 2024 
