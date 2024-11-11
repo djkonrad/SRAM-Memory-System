@@ -1,7 +1,7 @@
 \o Program:		@(#)$CDS: libManager version 23.1 - CAT38 06/19/2024 03:28 (sjfdcl966) $
 \o Sub version:		sub-version  s080 
-\o Arguments:		-unmapped -mpssession virtuoso1505481 -mpshost ece-linlab06.ece.gatech.edu -masterPID 1505481 -ADVM 
-\o Working Directory:	ece-linlab06.ece.gatech.edu:/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project
+\o Arguments:		-unmapped -mpssession virtuoso127426 -mpshost ece-linlab01.ece.gatech.edu -masterPID 127426 -ADVM 
+\o Working Directory:	ece-linlab01.ece.gatech.edu:/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project
 \o 64-bit offsets
 \o Qt version: 		5.15.9
 \o MPS virtuoso types registered: 68
@@ -14,7 +14,7 @@
 \o MPS service: map window
 \o Library Manager customization server connected.
 \a nrSetCurrentWindow(cdsLibManager)
-\a nrResizeWindow(cdsLibManager list(238 186 1320 828))
+\a nrResizeWindow(cdsLibManager list(575 27 1344 440))
 \a cdsLibManager->libListBox->value = "US_8ths"
 \a cdsLibManager->libLineEdit->value = "US_8ths"
 \a nrSetWindowVisibility(cdsLibManager "hide")
