@@ -30,6 +30,19 @@
 						<value>active</value>
 					</option>
 				</tooloptions>
+				<outputs>
+					<output>VT("/CLK")
+						<evalType>point</evalType>
+					</output>
+					<output>IT("/V0/PLUS")
+						<evalType>point</evalType>
+					</output>
+				</outputs>
+				<vars>
+					<var>VDDvoltage
+						<value>0.8</value>
+					</var>
+				</vars>
 			</test>
 		</tests>
 		<extensions>
@@ -68,10 +81,16 @@
 			<plottingoption>distributedplot_enabled
 				<value>no</value>
 			</plottingoption>
+			<plottingoption>autoplotmode
+				<value>Replace</value>
+			</plottingoption>
 		</plottingoptions>
 		<exploreroptions>
 			<exploreroption>waveformtemplate
 				<value>(None)</value>
+			</exploreroption>
+			<exploreroption>autoplotmode
+				<value>Replace</value>
 			</exploreroption>
 		</exploreroptions>
 		<incrementalsimsetup>
