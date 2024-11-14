@@ -2115,6 +2115,7 @@
 			</partition>
 		</component>
 		<component Name="paramSetup" Type="skillTable">expr</component>
+<<<<<<< Updated upstream
 		<component Name="relxOptions" Type="skillTable">asiEnvSaveTable
 			<partition Name="relxOpts">
 				<field Name="mosDeltadVtsat" Type="string">"0.1"</field>
@@ -2349,6 +2350,8 @@
 				<field Name="degRatioDevInclude" Type="string">"include"</field>
 			</partition>
 		</component>
+=======
+>>>>>>> Stashed changes
 		<component Name="simulationFiles" Type="skillTable">_simulationFiles
 			<field Name="allEVcdFiles" Type="list">nil</field>
 			<field Name="EVcdFile" Type="string">""</field>
