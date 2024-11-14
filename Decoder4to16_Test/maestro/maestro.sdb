@@ -8,14 +8,14 @@
 		<sharedvarinfo></sharedvarinfo>
 		<overwritehistory>0</overwritehistory>
 		<tests>
-			<test>ECE6130_Lionel_Andy_Decoder4to16_Test_1
+			<test>ece6130_project_Decoder4to16_Test_1
 				<tool>ADE</tool>
 				<tooloptions>
 					<option>cell
 						<value>Decoder4to16_Test</value>
 					</option>
 					<option>lib
-						<value>ECE6130_Lionel_Andy</value>
+						<value>ece6130_project</value>
 					</option>
 					<option>path
 						<value>$AXL_SETUPDB_DIR</value>
@@ -30,19 +30,6 @@
 						<value>active</value>
 					</option>
 				</tooloptions>
-				<outputs>
-					<output>VT("/CLK")
-						<evalType>point</evalType>
-					</output>
-					<output>IT("/V0/PLUS")
-						<evalType>point</evalType>
-					</output>
-				</outputs>
-				<vars>
-					<var>VDDvoltage
-						<value>0.8</value>
-					</var>
-				</vars>
 			</test>
 		</tests>
 		<extensions>
@@ -54,7 +41,7 @@
 		</extensions>
 		<currentmode>Single Run, Sweeps and Corners</currentmode>
 		<checksasserts netlist="0">
-			<test netlist="0" netlistscope="all">ECE6130_Lionel_Andy_Decoder4to16_Test_1</test>
+			<test netlist="0" netlistscope="all">ece6130_project_Decoder4to16_Test_1</test>
 		</checksasserts>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
@@ -81,16 +68,10 @@
 			<plottingoption>distributedplot_enabled
 				<value>no</value>
 			</plottingoption>
-			<plottingoption>autoplotmode
-				<value>Replace</value>
-			</plottingoption>
 		</plottingoptions>
 		<exploreroptions>
 			<exploreroption>waveformtemplate
 				<value>(None)</value>
-			</exploreroption>
-			<exploreroption>autoplotmode
-				<value>Replace</value>
 			</exploreroption>
 		</exploreroptions>
 		<incrementalsimsetup>
