@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      ltesi3
+HostName                       ece-linlab03.ece.gatech.edu
+ProcessIdentifier              1292803
+ProcessCreationTime_UTC        1731615465
+ProcessCreationTime_Readable   Thu Nov 14 15:17:45 2024 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Inverter_A_4xLarger/schematic/sch.oa.cdslck
+TimeEditLocked                 Thu Nov 14 16:52:06 2024 EST
