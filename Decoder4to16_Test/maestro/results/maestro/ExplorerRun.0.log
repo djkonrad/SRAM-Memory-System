@@ -1,15 +1,13 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Thu Nov  7 15:45:18 2024 
+Current time: Thu Nov 14 15:00:42 2024 
 Best design point: 1
 Design specs: 
-	ECE6130_Lionel_Andy_Decoder4to16_Test_1	corner	Nominal - 
-	IT("/V0/PLUS")		Error	No
-	average(i("/V0/PLUS" ?result "dc"))		Error	No
+	ece6130_project_Decoder4to16_Test_1	corner	Nominal - 
 Design parameters: 
 
 ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Thu Nov  7 15:45:35 2024 
+Current time: Thu Nov 14 15:00:52 2024 
