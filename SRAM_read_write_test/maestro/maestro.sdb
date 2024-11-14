@@ -30,26 +30,7 @@
 						<value>active</value>
 					</option>
 				</tooloptions>
-				<vars>
-					<var>f
-						<value></value>
-					</var>
-					<var>fF
-						<value></value>
-					</var>
-					<var>s
-						<value></value>
-					</var>
-					<var>V
-						<value></value>
-					</var>
-					<var>nw_sa
-						<value></value>
-					</var>
-					<var>pw_sa
-						<value></value>
-					</var>
-				</vars>
+				<vars></vars>
 			</test>
 		</tests>
 		<extensions>

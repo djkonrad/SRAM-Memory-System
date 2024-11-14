@@ -3,8 +3,8 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Nov 10 22:56:32 2024</timestamp>
-			<uuid>{1de5fa03-72b1-4146-90c6-fa804cc0c423}</uuid>
+			<timestamp>Nov 11 17:44:49 2024</timestamp>
+			<uuid>{04d44e76-7fc3-417e-a6e6-02b81b476227}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
 			<resultsname>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/SRAM_read_write_test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
