@@ -34,7 +34,30 @@
 					<var>VDD
 						<value>0.8</value>
 					</var>
+					<var>O
+						<value></value>
+					</var>
 				</vars>
+				<outputs>
+					<output>/A0
+						<evalType>point</evalType>
+					</output>
+					<output>/A1
+						<evalType>point</evalType>
+					</output>
+					<output>/A2
+						<evalType>point</evalType>
+					</output>
+					<output>/A3
+						<evalType>point</evalType>
+					</output>
+					<output>/A4
+						<evalType>point</evalType>
+					</output>
+					<output>/A5
+						<evalType>point</evalType>
+					</output>
+				</outputs>
 			</test>
 		</tests>
 		<extensions>
@@ -50,7 +73,7 @@
 		</checksasserts>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
-				<value>(None)</value>
+				<value></value>
 			</plottingoption>
 			<plottingoption>plottingmode
 				<value>Replace</value>
@@ -62,7 +85,7 @@
 				<value>no</value>
 			</plottingoption>
 			<plottingoption>useMaestroPlottingTemplate
-				<value>yes</value>
+				<value>no</value>
 			</plottingoption>
 			<plottingoption>allplottingtemplates
 				<value></value>
@@ -86,6 +109,9 @@
 			<copyreferenceresults>1</copyreferenceresults>
 		</incrementalsimsetup>
 		<overwritehistoryname>ExplorerRun.0</overwritehistoryname>
+		<incrementalsimulationoptions>
+			<incrementalSimulation>0</incrementalSimulation>
+		</incrementalsimulationoptions>
 	</active>
 	<history>History
 	</history>

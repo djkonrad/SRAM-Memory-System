@@ -3,15 +3,15 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Nov 14 15:00:42 2024</timestamp>
-			<uuid>{758aa20d-9502-4708-9d9e-a130d8fe0c99}</uuid>
+			<timestamp>Nov 14 19:43:55 2024</timestamp>
+			<uuid>{fa13c22a-f91e-45b3-a60f-b5be51a7954d}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<resultsname>/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
 			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
-			<runlog>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlog>/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
-			<psfdir>/nethome/ltesi3/simulation/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<psfdir>/nethome/dkonrad3/simulation/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
 			<simdir>$AXL_PROJECT_DIR/ece6130_project/Decoder4to16_Test/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
 	</history>

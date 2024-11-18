@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tzhao336
+HostName                       ece-linlab01.ece.gatech.edu
+ProcessIdentifier              64016
+ProcessCreationTime_UTC        1731801312
+ProcessCreationTime_Readable   Sat Nov 16 18:55:12 2024 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/mux_decoder/symbol/symbol.oa.cdslck
+TimeEditLocked                 Sat Nov 16 19:10:55 2024 EST
