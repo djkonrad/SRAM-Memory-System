@@ -12,5 +12,5 @@ ProcessCreationTime_Readable   Mon Nov 18 15:39:50 2024 EST
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
-FilePathUsedToEditLock         /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/mux_decoder/schematic/sch.oa.cdslck
-TimeEditLocked                 Mon Nov 18 16:02:25 2024 EST
+FilePathUsedToEditLock         /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/precharge_BL/schematic/sch.oa.cdslck
+TimeEditLocked                 Mon Nov 18 16:55:55 2024 EST
