@@ -1,6 +1,6 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Mon Nov 11 17:44:50 2024 
+Current time: Mon Nov 18 16:53:11 2024 
 Best design point: 1
 Design specs: 
 	ece6130_project_SRAM_read_write_test_1	corner	Nominal - 
@@ -10,4 +10,4 @@ ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Mon Nov 11 17:44:59 2024 
+Current time: Mon Nov 18 16:53:20 2024 
