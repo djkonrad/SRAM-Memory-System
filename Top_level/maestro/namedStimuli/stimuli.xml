@@ -2,7 +2,7 @@
 <stimuliset>
     <namedstimuli>
         <stimuliname>CLK</stimuliname>
-        <timeStamp>18/11/2024;3:50:31:PM</timeStamp>
+        <timeStamp>18/11/2024;5:32:52:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -35,7 +35,7 @@
                 <cdfname>per</cdfname>
                 <prompt>Period</prompt>
                 <datatype>string</datatype>
-                <value>2n</value>
+                <value>1n</value>
                 <defvalue></defvalue>
             </parameter>
         </parameterset>
@@ -2794,7 +2794,7 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>WE</stimuliname>
-        <timeStamp>18/11/2024;3:58:8:PM</timeStamp>
+        <timeStamp>18/11/2024;5:25:34:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -2806,7 +2806,7 @@
                 <cdfname>tvpairs</cdfname>
                 <prompt>Number of pairs of points</prompt>
                 <datatype>int</datatype>
-                <value>10</value>
+                <value>14</value>
                 <defvalue>2</defvalue>
             </parameter>
             <parameter>
@@ -2904,7 +2904,7 @@
                 <cdfname>v7</cdfname>
                 <prompt>Voltage 7</prompt>
                 <datatype>string</datatype>
-                <value>0</value>
+                <value>VAR(&quot;VDD&quot;)</value>
                 <defvalue>0</defvalue>
             </parameter>
             <parameter>
@@ -2918,7 +2918,7 @@
                 <cdfname>v8</cdfname>
                 <prompt>Voltage 8</prompt>
                 <datatype>string</datatype>
-                <value>0</value>
+                <value>VAR(&quot;VDD&quot;)</value>
                 <defvalue>0</defvalue>
             </parameter>
             <parameter>
@@ -2932,7 +2932,7 @@
                 <cdfname>v9</cdfname>
                 <prompt>Voltage 9</prompt>
                 <datatype>string</datatype>
-                <value>0</value>
+                <value>VAR(&quot;VDD&quot;)</value>
                 <defvalue>0</defvalue>
             </parameter>
             <parameter>
@@ -2945,6 +2945,62 @@
             <parameter>
                 <cdfname>v10</cdfname>
                 <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t11</cdfname>
+                <prompt>Time 11</prompt>
+                <datatype>string</datatype>
+                <value>3.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v11</cdfname>
+                <prompt>Voltage 11</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t12</cdfname>
+                <prompt>Time 12</prompt>
+                <datatype>string</datatype>
+                <value>3.5001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v12</cdfname>
+                <prompt>Voltage 12</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t13</cdfname>
+                <prompt>Time 13</prompt>
+                <datatype>string</datatype>
+                <value>4n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v13</cdfname>
+                <prompt>Voltage 13</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t14</cdfname>
+                <prompt>Time 14</prompt>
+                <datatype>string</datatype>
+                <value>4.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v14</cdfname>
+                <prompt>Voltage 14</prompt>
                 <datatype>string</datatype>
                 <value>0</value>
                 <defvalue>0</defvalue>
@@ -2974,7 +3030,7 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>SAE</stimuliname>
-        <timeStamp>18/11/2024;3:58:12:PM</timeStamp>
+        <timeStamp>18/11/2024;5:25:45:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -2986,7 +3042,7 @@
                 <cdfname>tvpairs</cdfname>
                 <prompt>Number of pairs of points</prompt>
                 <datatype>int</datatype>
-                <value>10</value>
+                <value>11</value>
                 <defvalue>2</defvalue>
             </parameter>
             <parameter>
@@ -3091,7 +3147,7 @@
                 <cdfname>t8</cdfname>
                 <prompt>Time 8</prompt>
                 <datatype>string</datatype>
-                <value>2n</value>
+                <value>4n</value>
                 <defvalue></defvalue>
             </parameter>
             <parameter>
@@ -3105,26 +3161,40 @@
                 <cdfname>t9</cdfname>
                 <prompt>Time 9</prompt>
                 <datatype>string</datatype>
-                <value>2.005n</value>
+                <value>4.001n</value>
                 <defvalue></defvalue>
             </parameter>
             <parameter>
                 <cdfname>v9</cdfname>
                 <prompt>Voltage 9</prompt>
                 <datatype>string</datatype>
-                <value>0</value>
+                <value>VAR(&quot;VDD&quot;)</value>
                 <defvalue>0</defvalue>
             </parameter>
             <parameter>
                 <cdfname>t10</cdfname>
                 <prompt>Time 10</prompt>
                 <datatype>string</datatype>
-                <value>3n</value>
+                <value>5.0n</value>
                 <defvalue></defvalue>
             </parameter>
             <parameter>
                 <cdfname>v10</cdfname>
                 <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t11</cdfname>
+                <prompt>Time 11</prompt>
+                <datatype>string</datatype>
+                <value>5.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v11</cdfname>
+                <prompt>Voltage 11</prompt>
                 <datatype>string</datatype>
                 <value>0</value>
                 <defvalue>0</defvalue>
@@ -3154,7 +3224,7 @@
     </namedstimuli>
     <namedstimuli>
         <stimuliname>CLK_bar</stimuliname>
-        <timeStamp>18/11/2024;4:30:54:PM</timeStamp>
+        <timeStamp>18/11/2024;5:32:57:PM</timeStamp>
         <simStopTime>1n</simStopTime>
         <isourceResistorValue>1k</isourceResistorValue>
         <libname></libname>
@@ -3187,7 +3257,7 @@
                 <cdfname>per</cdfname>
                 <prompt>Period</prompt>
                 <datatype>string</datatype>
-                <value>2n</value>
+                <value>1n</value>
                 <defvalue></defvalue>
             </parameter>
         </parameterset>
