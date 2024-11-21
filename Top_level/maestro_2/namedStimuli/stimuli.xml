@@ -1,0 +1,3279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stimuliset>
+    <namedstimuli>
+        <stimuliname>CLK</stimuliname>
+        <timeStamp>20/11/2024;11:33:31:AM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pulse</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpulse</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>per</cdfname>
+                <prompt>Period</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>td</cdfname>
+                <prompt>Delay time</prompt>
+                <datatype>string</datatype>
+                <value>200.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>VDD</stimuliname>
+        <timeStamp>18/11/2024;3:51:30:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>dc</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vdc</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue></defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>VSS</stimuliname>
+        <timeStamp>18/11/2024;3:51:42:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>dc</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vdc</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A0</stimuliname>
+        <timeStamp>18/11/2024;3:57:6:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A1</stimuliname>
+        <timeStamp>18/11/2024;3:57:10:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A2</stimuliname>
+        <timeStamp>18/11/2024;3:57:13:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A3</stimuliname>
+        <timeStamp>18/11/2024;3:57:15:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A4</stimuliname>
+        <timeStamp>18/11/2024;3:57:18:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A5</stimuliname>
+        <timeStamp>18/11/2024;3:57:21:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>A6</stimuliname>
+        <timeStamp>18/11/2024;3:57:24:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W0</stimuliname>
+        <timeStamp>18/11/2024;4:2:42:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W1</stimuliname>
+        <timeStamp>18/11/2024;3:57:39:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W2</stimuliname>
+        <timeStamp>18/11/2024;3:57:44:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W3</stimuliname>
+        <timeStamp>18/11/2024;4:3:11:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W4</stimuliname>
+        <timeStamp>18/11/2024;3:57:51:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W5</stimuliname>
+        <timeStamp>18/11/2024;4:3:33:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W6</stimuliname>
+        <timeStamp>18/11/2024;3:57:56:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>W7</stimuliname>
+        <timeStamp>18/11/2024;4:3:47:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>10</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>WE</stimuliname>
+        <timeStamp>18/11/2024;5:25:34:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>14</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>2n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>2.005n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>3n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t11</cdfname>
+                <prompt>Time 11</prompt>
+                <datatype>string</datatype>
+                <value>3.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v11</cdfname>
+                <prompt>Voltage 11</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t12</cdfname>
+                <prompt>Time 12</prompt>
+                <datatype>string</datatype>
+                <value>3.5001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v12</cdfname>
+                <prompt>Voltage 12</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t13</cdfname>
+                <prompt>Time 13</prompt>
+                <datatype>string</datatype>
+                <value>4n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v13</cdfname>
+                <prompt>Voltage 13</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t14</cdfname>
+                <prompt>Time 14</prompt>
+                <datatype>string</datatype>
+                <value>4.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v14</cdfname>
+                <prompt>Voltage 14</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>SAE</stimuliname>
+        <timeStamp>18/11/2024;5:25:45:PM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pwl</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpwl</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>tvpairs</cdfname>
+                <prompt>Number of pairs of points</prompt>
+                <datatype>int</datatype>
+                <value>11</value>
+                <defvalue>2</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t1</cdfname>
+                <prompt>Time 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t2</cdfname>
+                <prompt>Time 2</prompt>
+                <datatype>string</datatype>
+                <value>500.0p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t3</cdfname>
+                <prompt>Time 3</prompt>
+                <datatype>string</datatype>
+                <value>500.1p</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v3</cdfname>
+                <prompt>Voltage 3</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t4</cdfname>
+                <prompt>Time 4</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v4</cdfname>
+                <prompt>Voltage 4</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t5</cdfname>
+                <prompt>Time 5</prompt>
+                <datatype>string</datatype>
+                <value>1.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v5</cdfname>
+                <prompt>Voltage 5</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t6</cdfname>
+                <prompt>Time 6</prompt>
+                <datatype>string</datatype>
+                <value>1.5n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v6</cdfname>
+                <prompt>Voltage 6</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t7</cdfname>
+                <prompt>Time 7</prompt>
+                <datatype>string</datatype>
+                <value>1.501n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v7</cdfname>
+                <prompt>Voltage 7</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t8</cdfname>
+                <prompt>Time 8</prompt>
+                <datatype>string</datatype>
+                <value>4n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v8</cdfname>
+                <prompt>Voltage 8</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t9</cdfname>
+                <prompt>Time 9</prompt>
+                <datatype>string</datatype>
+                <value>4.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v9</cdfname>
+                <prompt>Voltage 9</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t10</cdfname>
+                <prompt>Time 10</prompt>
+                <datatype>string</datatype>
+                <value>5.0n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v10</cdfname>
+                <prompt>Voltage 10</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>t11</cdfname>
+                <prompt>Time 11</prompt>
+                <datatype>string</datatype>
+                <value>5.001n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v11</cdfname>
+                <prompt>Voltage 11</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>vdc</cdfname>
+                <prompt>DC voltage</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>pwlfilter</cdfname>
+                <prompt>Cosine Filter</prompt>
+                <datatype>cyclic</datatype>
+                <value> </value>
+                <defvalue> </defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+    <namedstimuli>
+        <stimuliname>CLK_bar</stimuliname>
+        <timeStamp>20/11/2024;11:33:38:AM</timeStamp>
+        <simStopTime>1n</simStopTime>
+        <isourceResistorValue>1k</isourceResistorValue>
+        <libname></libname>
+        <srctype>pulse</srctype>
+        <sourcetype>V</sourcetype>
+        <cdfinstname>vpulse</cdfinstname>
+        <parameterset>
+            <parameter>
+                <cdfname>FNpairs</cdfname>
+                <prompt>Number of noise/freq pairs</prompt>
+                <datatype>int</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v1</cdfname>
+                <prompt>Voltage 1</prompt>
+                <datatype>string</datatype>
+                <value>VAR(&quot;VDD&quot;)</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>v2</cdfname>
+                <prompt>Voltage 2</prompt>
+                <datatype>string</datatype>
+                <value>0</value>
+                <defvalue>0</defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>per</cdfname>
+                <prompt>Period</prompt>
+                <datatype>string</datatype>
+                <value>1n</value>
+                <defvalue></defvalue>
+            </parameter>
+            <parameter>
+                <cdfname>td</cdfname>
+                <prompt>Delay time</prompt>
+                <datatype>string</datatype>
+                <value>200p</value>
+                <defvalue></defvalue>
+            </parameter>
+        </parameterset>
+    </namedstimuli>
+</stimuliset>
