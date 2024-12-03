@@ -14,18 +14,6 @@
 			<psfdir>/nethome/sgriffith36/simulation/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
 			<simdir>$AXL_PROJECT_DIR/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.2
-			<timestamp>Nov 14 18:46:17 2024</timestamp>
-			<uuid>{846d92d1-f1eb-47b3-8222-31977a219eb8}</uuid>
-			<locked>0</locked>
-			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname>/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
-			<runlog>/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
-			<psfdir>/nethome/dkonrad3/simulation/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
-			<simdir>$AXL_PROJECT_DIR/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
-		</historyentry>
 		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.3
 			<timestamp>Nov 14 18:48:09 2024</timestamp>
 			<uuid>{f50d4149-624c-47e6-a776-2dfe3e97eaf5}</uuid>
@@ -132,6 +120,18 @@
 			<runlog>/nethome/dkonrad3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
 			<psfdir>/nethome/dkonrad3/simulation/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.12
+			<timestamp>Nov 21 16:12:43 2024</timestamp>
+			<uuid>{d1299b9b-5f2d-451d-a586-337dee1cfc1d}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/nethome/tzhao336/simulation/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
 			<simdir>$AXL_PROJECT_DIR/ece6130_project/address_circuit/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
 	</history>

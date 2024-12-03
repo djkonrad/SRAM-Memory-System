@@ -3,15 +3,15 @@
 	<active>Active Setup</active>
 	<history>History
 		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
-			<timestamp>Oct 31 16:34:43 2024</timestamp>
-			<uuid>{2f668e82-ddfd-4162-8f32-e912f5116eb7}</uuid>
+			<timestamp>Nov 21 18:27:26 2024</timestamp>
+			<uuid>{a45eb277-e4d1-4873-8dc3-c90aa2877856}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<resultsname>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
 			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
-			<runlog>/nethome/ltesi3/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlog>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
 			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
-			<psfdir>/nethome/ltesi3/simulation/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<psfdir>/nethome/tzhao336/simulation/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
 			<simdir>$AXL_PROJECT_DIR/ece6130_project/sense_amplifier1_test/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 		</historyentry>
 	</history>
