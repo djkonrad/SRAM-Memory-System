@@ -3,8 +3,8 @@
 	<Test Name="ece6130_project_Write_Enable_1">
 		<component Name="adeInfo" Type="skillTable">adeinfo
 			<field Name="descriptiontext" Type="string">"None"</field>
-			<field Name="designInfo" Type="list">("ece6130_project" "Write_Enable" "schematic" "spectre")</field>
-			<field Name="projectDir" Type="string">"/nethome/sgriffith36/simulation/ece6130_project/Write_Enable/maestro/results/maestro/.tmpADEDir_sgriffith36/ece6130_project_Write_Enable_1/simulation"</field>
+			<field Name="designInfo" Type="list">("ece6130_project" "Write_Enable_layout_only" "schematic" "spectre")</field>
+			<field Name="projectDir" Type="string">"/nethome/sgriffith36/simulation/ece6130_project/Write_Enable_layout_only/maestro/results/maestro/.tmpADEDir_sgriffith36/ece6130_project_Write_Enable_1/simulation"</field>
 		</component>
 		<component Name="rfstim" Type="skillTable">rfstim</component>
 		<component Name="analyses" Type="skillTable">asiEnvSaveTable

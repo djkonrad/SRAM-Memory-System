@@ -7,12 +7,12 @@
 			<uuid>{41f1ea7f-c545-44ce-b66e-014d569dc1a5}</uuid>
 			<locked>0</locked>
 			<mode>Single Run, Sweeps and Corners</mode>
-			<resultsname>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Write_Enable/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
-			<runlog>/nethome/sgriffith36/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Write_Enable/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
-			<psfdir>/nethome/sgriffith36/simulation/ece6130_project/Write_Enable/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
-			<simdir>$AXL_PROJECT_DIR/ece6130_project/Write_Enable/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<resultsname>/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Write_Enable/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults></simresults>
+			<runlog></runlog>
+			<runlogfile></runlogfile>
+			<psfdir></psfdir>
+			<simdir></simdir>
 		</historyentry>
 	</history>
 </setupdb>
