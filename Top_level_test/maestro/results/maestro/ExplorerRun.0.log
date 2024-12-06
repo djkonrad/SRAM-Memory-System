@@ -1,6 +1,6 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Thu Dec  5 03:44:40 2024 
+Current time: Thu Dec  5 21:22:54 2024 
 Best design point: 1
 Design specs: 
 	ece6130_project_Top_level_test_andy_1	corner	Nominal - 
@@ -10,4 +10,4 @@ ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Thu Dec  5 03:45:04 2024 
+Current time: Thu Dec  5 21:23:17 2024 
