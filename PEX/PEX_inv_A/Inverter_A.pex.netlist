@@ -1,0 +1,23 @@
+// File: /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/PEX/PEX_inv_A/Inverter_A.pex.netlist
+// Created: Thu Dec  5 16:16:47 2024
+// Program "Calibre xRC"
+// Version "v2024.3_37.19"
+// 
+simulator lang=spectre
+include "/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/PEX/PEX_inv_A/Inverter_A.pex.netlist.pex"
+subckt Inverter_A (  IN VSS VDD OUT )
+// 
+// OUT	OUT
+// VDD	VDD
+// VSS	VSS
+// IN	IN
+MM0 ( N_OUT_MM0_d N_IN_MM0_g N_VSS_MM0_s N_VSS_MM0_b ) NMOS_VTL l=5e-08 \
+ w=1e-07 ad=2.05e-14 as=2.05e-14 pd=6.1e-07 ps=6.1e-07
+MM1 ( N_OUT_MM1_d N_IN_MM1_g N_VDD_MM1_s N_VDD_MM1_b ) PMOS_VTL l=5e-08 \
+ w=3e-07 ad=6.15e-14 as=6.15e-14 pd=1.01e-06 ps=1.01e-06
+// 
+include "/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/PEX/PEX_inv_A/Inverter_A.pex.netlist.INVERTER_A.pxi"
+// 
+ends INVERTER_A
+// 
+// 

@@ -1,0 +1,109 @@
+// File: /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/SRAM_cell.pex.netlist.pex
+// Created: Thu Dec  5 16:49:47 2024
+// Program "Calibre xRC"
+// Version "v2024.3_37.19"
+// Nominal Temperature: 25C
+// Circuit Temperature: 25C
+// 
+simulator lang=spectre
+subckt PM_SRAM_CELL\%VSS ( 1 7 15 29 34 40 42 44 )
+c29 ( 44 0 ) capacitor c=0.0341175f
+c30 ( 42 0 ) capacitor c=0.00458922f
+c31 ( 40 0 ) capacitor c=0.0138461f
+c32 ( 34 0 ) capacitor c=0.00525609f
+c33 ( 29 0 ) capacitor c=0.00280145f
+c34 ( 15 0 ) capacitor c=0.00510972f
+c35 ( 7 0 ) capacitor c=0.00510366f
+r36 (  42 44 ) resistor r=1.75
+r37 (  38 42 ) resistor r=0.139731
+r38 (  38 40 ) resistor r=0.943548
+r39 (  34 44 ) resistor r=102.4
+r40 (  29 40 ) resistor r=102.4
+r41 (  7 29 ) resistor r=102.4
+r42 (  1 34 ) resistor r=102.4
+r43 (  1 15 ) resistor r=0.248462
+ends PM_SRAM_CELL\%VSS
+
+subckt PM_SRAM_CELL\%!BL ( 1 8 10 )
+c22 ( 10 0 ) capacitor c=0.026625f
+c23 ( 1 0 ) capacitor c=0.00511872f
+r24 (  8 10 ) resistor r=1.75
+r25 (  1 10 ) resistor r=102.4
+ends PM_SRAM_CELL\%!BL
+
+subckt PM_SRAM_CELL\%BL ( 1 8 10 )
+c17 ( 10 0 ) capacitor c=0.0439889f
+c18 ( 1 0 ) capacitor c=0.00509139f
+r19 (  8 10 ) resistor r=1.74107
+r20 (  1 10 ) resistor r=102.4
+ends PM_SRAM_CELL\%BL
+
+subckt PM_SRAM_CELL\%WL ( 1 2 12 14 15 17 23 )
+c26 ( 23 0 ) capacitor c=0.0430957f
+c27 ( 15 0 ) capacitor c=0.0100055f
+c28 ( 14 0 ) capacitor c=0.00805936f
+c29 ( 12 0 ) capacitor c=0.00799817f
+c30 ( 1 0 ) capacitor c=0.0106952f
+r31 (  21 23 ) resistor r=5.72923
+r32 (  17 21 ) resistor r=0.394615
+r33 (  14 23 ) resistor r=89.3538
+r34 (  14 15 ) resistor r=4.7687
+r35 (  10 21 ) resistor r=89.3538
+r36 (  10 12 ) resistor r=4.7687
+r37 (  2 15 ) resistor r=16.38
+r38 (  1 12 ) resistor r=17.16
+ends PM_SRAM_CELL\%WL
+
+subckt PM_SRAM_CELL\%VDD ( 4 7 13 )
+c13 ( 19 0 ) capacitor c=0.00427902f
+c14 ( 13 0 ) capacitor c=0.0303521f
+c15 ( 7 0 ) capacitor c=0.00985492f
+r16 (  14 19 ) resistor r=0.212696
+r17 (  7 14 ) resistor r=0.719286
+r18 (  4 13 ) resistor r=0.511538
+r19 (  4 19 ) resistor r=3.11308
+ends PM_SRAM_CELL\%VDD
+
+subckt PM_SRAM_CELL\%QBAR ( 1 2 10 11 13 15 19 23 )
+c38 ( 23 0 ) capacitor c=0.00419863f
+c39 ( 19 0 ) capacitor c=0.00897543f
+c40 ( 15 0 ) capacitor c=0.00270393f
+c41 ( 13 0 ) capacitor c=0.0115509f
+c42 ( 10 0 ) capacitor c=0.0048938f
+c43 ( 2 0 ) capacitor c=0.0133712f
+c44 ( 1 0 ) capacitor c=0.0189859f
+r45 (  21 23 ) resistor r=0.79931
+r46 (  19 21 ) resistor r=0.21314
+r47 (  19 20 ) resistor r=2.45538
+r48 (  13 15 ) resistor r=2.41154
+r49 (  11 15 ) resistor r=0.106158
+r50 (  11 20 ) resistor r=0.106158
+r51 (  10 23 ) resistor r=89.3538
+r52 (  6 10 ) resistor r=4.7687
+r53 (  3 10 ) resistor r=4.7687
+r54 (  2 3 ) resistor r=22.23
+r55 (  1 6 ) resistor r=34.71
+ends PM_SRAM_CELL\%QBAR
+
+subckt PM_SRAM_CELL\%Q ( 1 2 10 11 13 17 19 20 21 )
+c35 ( 21 0 ) capacitor c=0.00298122f
+c36 ( 20 0 ) capacitor c=0.0010027f
+c37 ( 19 0 ) capacitor c=0.01041f
+c38 ( 17 0 ) capacitor c=0.00549283f
+c39 ( 11 0 ) capacitor c=0.013823f
+c40 ( 10 0 ) capacitor c=0.00490796f
+c41 ( 2 0 ) capacitor c=0.0141418f
+c42 ( 1 0 ) capacitor c=0.016418f
+r43 (  19 20 ) resistor r=2.41154
+r44 (  15 20 ) resistor r=0.21314
+r45 (  15 17 ) resistor r=1.20552
+r46 (  13 21 ) resistor r=0.106158
+r47 (  13 19 ) resistor r=0.106158
+r48 (  11 21 ) resistor r=2.38231
+r49 (  10 17 ) resistor r=89.3538
+r50 (  6 10 ) resistor r=4.7687
+r51 (  3 10 ) resistor r=4.7687
+r52 (  2 3 ) resistor r=21.84
+r53 (  1 6 ) resistor r=35.1
+ends PM_SRAM_CELL\%Q
+

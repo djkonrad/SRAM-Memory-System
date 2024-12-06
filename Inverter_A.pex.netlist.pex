@@ -1,0 +1,60 @@
+// File: /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/Inverter_A.pex.netlist.pex
+// Created: Thu Dec  5 16:27:19 2024
+// Program "Calibre xRC"
+// Version "v2024.3_37.19"
+// Nominal Temperature: 25C
+// Circuit Temperature: 25C
+// 
+simulator lang=spectre
+subckt PM_INVERTER_A\%IN ( 1 2 14 18 )
+c10 ( 18 0 ) capacitor c=0.00580241f
+c11 ( 13 0 ) capacitor c=0.00322799f
+c12 ( 3 0 ) capacitor c=0.00677519f
+c13 ( 2 0 ) capacitor c=0.0242966f
+c14 ( 1 0 ) capacitor c=0.0338841f
+r15 (  14 18 ) resistor r=0.0633333
+r16 (  10 13 ) resistor r=4.56151
+r17 (  7 13 ) resistor r=4.56151
+r18 (  5 18 ) resistor r=89.3538
+r19 (  3 13 ) resistor r=0.0433679
+r20 (  3 5 ) resistor r=7.02
+r21 (  2 7 ) resistor r=32.37
+r22 (  1 10 ) resistor r=39.39
+ends PM_INVERTER_A\%IN
+
+subckt PM_INVERTER_A\%VSS ( 1 7 12 13 27 )
+c10 ( 27 0 ) capacitor c=0.0233848f
+c11 ( 18 0 ) capacitor c=0.00513521f
+c12 ( 13 0 ) capacitor c=0.00758582f
+c13 ( 7 0 ) capacitor c=0.00920834f
+c14 ( 1 0 ) capacitor c=0.00730514f
+r15 (  20 27 ) resistor r=0.0335492
+r16 (  18 27 ) resistor r=0.171069
+r17 (  18 19 ) resistor r=0.803846
+r18 (  12 13 ) resistor r=0.104341
+r19 (  12 19 ) resistor r=0.108355
+r20 (  7 13 ) resistor r=0.719286
+r21 (  1 20 ) resistor r=0.719286
+ends PM_INVERTER_A\%VSS
+
+subckt PM_INVERTER_A\%VDD ( 4 7 12 13 27 )
+c10 ( 27 0 ) capacitor c=0.0226274f
+c11 ( 18 0 ) capacitor c=0.00513521f
+c12 ( 13 0 ) capacitor c=0.0076234f
+c13 ( 7 0 ) capacitor c=0.0125528f
+c14 ( 4 0 ) capacitor c=0.0109017f
+r15 (  20 27 ) resistor r=0.0335492
+r16 (  18 27 ) resistor r=0.171069
+r17 (  18 19 ) resistor r=0.803846
+r18 (  12 13 ) resistor r=0.104341
+r19 (  12 19 ) resistor r=0.108355
+r20 (  7 13 ) resistor r=1.14
+r21 (  4 20 ) resistor r=1.14
+ends PM_INVERTER_A\%VDD
+
+subckt PM_INVERTER_A\%OUT ( 1 3 5 )
+c6 ( 1 0 ) capacitor c=0.0347642f
+r7 (  3 5 ) resistor r=2.17143
+r8 (  1 5 ) resistor r=0.651429
+ends PM_INVERTER_A\%OUT
+

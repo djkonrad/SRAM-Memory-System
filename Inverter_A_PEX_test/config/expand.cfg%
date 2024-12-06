@@ -1,0 +1,13 @@
+//Revision 8
+config Inverter_A_PEX_test;
+design ece6130_project.Inverter_A_PEX_test:schematic;
+liblist ece6130_project;
+
+viewlist ahdl, cmos_sch, schematic, spectre;
+stoplist spectre;
+
+
+inst (ece6130_project.Inverter_A_PEX_test:schematic).I1 binding :schematic;
+
+
+endconfig

@@ -1,0 +1,32 @@
+// File: /nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/SRAM_cell.pex.netlist
+// Created: Thu Dec  5 16:49:47 2024
+// Program "Calibre xRC"
+// Version "v2024.3_37.19"
+// 
+simulator lang=spectre
+include "/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/SRAM_cell.pex.netlist.pex"
+subckt SRAM_cell (  VSS !BL BL WL VDD )
+// 
+// VDD	VDD
+// WL	WL
+// BL	BL
+// !BL	!BL
+// VSS	VSS
+MM6 ( N_QBAR_MM6_d N_WL_MM6_g N_!BL_MM6_s N_VSS_MM6_b ) NMOS_VTL l=5e-08 \
+ w=1e-07 ad=3.405e-14 as=2.275e-14 pd=8.55e-07 ps=6.55e-07
+MM7 ( N_QBAR_MM6_d N_Q_MM7_g N_VSS_MM7_s N_VSS_MM6_b ) NMOS_VTL l=5e-08 \
+ w=1.1e-07 ad=3.405e-14 as=6.655e-14 pd=8.55e-07 ps=1.43e-06
+MM9 ( N_Q_MM9_d N_QBAR_MM9_g N_VSS_MM7_s N_VSS_MM6_b ) NMOS_VTL l=5e-08 \
+ w=1.1e-07 ad=3.345e-14 as=6.655e-14 pd=8.45e-07 ps=1.43e-06
+MM11 ( N_BL_MM11_d N_WL_MM11_g N_Q_MM9_d N_VSS_MM6_b ) NMOS_VTL l=5e-08 \
+ w=1e-07 ad=2.225e-14 as=3.345e-14 pd=6.45e-07 ps=8.45e-07
+MM8 ( N_QBAR_MM8_d N_Q_MM8_g N_VDD_MM8_s N_VDD_MM8_b ) PMOS_VTL l=5e-08 \
+ w=1e-07 ad=2.3e-14 as=3.925e-14 pd=6.6e-07 ps=9.85e-07
+MM10 ( N_Q_MM10_d N_QBAR_MM10_g N_VDD_MM8_s N_VDD_MM8_b ) PMOS_VTL l=5e-08 \
+ w=1e-07 ad=2.525e-14 as=3.925e-14 pd=7.05e-07 ps=9.85e-07
+// 
+include "/nethome/tzhao336/ECE6130_Updated/ECE6130_LAB/Cadence/ece6130_project/SRAM_cell.pex.netlist.SRAM_CELL.pxi"
+// 
+ends SRAM_CELL
+// 
+// 
